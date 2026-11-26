@@ -34,8 +34,3 @@
 | **Portfólio** | Meu site pessoal com projetos e habilidades | [Acessar](https://portfolio-tawny-phi-93.vercel.app/) |
 | **E-commerce** | Projeto de loja virtual (front-end) | [Acessar](https://ecommerce-eight-plum-27.vercel.app/) |
  
- 
-<p align="center">
-  <i>Aberto a oportunidades como Desenvolvedor.</i>
-</p>
- 
